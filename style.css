@@ -1,0 +1,76 @@
+/* Page Styling */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f2f7ff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main Container */
+
+.container {
+    width: 70%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+
+h1 {
+    color: #0056b3;
+}
+
+/* Paragraph */
+
+p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Image */
+
+img {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 10px;
+    border: 4px solid #0056b3;
+    margin-top: 20px;
+}
+
+/* Link */
+
+a {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 18px;
+    text-decoration: none;
+    color: #e63946;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* Button */
+
+button {
+    margin-top: 25px;
+    padding: 12px 30px;
+    font-size: 18px;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #003f80;
+}
